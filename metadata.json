@@ -1,0 +1,6 @@
+{
+  "name": "Suprem Knowledge Console",
+  "description": "The command center for Suprem Knowledge: an elite Gemini-powered AI entity featuring real-time speech interaction, screen vision perception, and simulated OS agency.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
